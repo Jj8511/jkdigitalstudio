@@ -1,0 +1,8 @@
+# JK Digital Studio
+> JK Digital Studio shares simple, beginner-friendly AI tools and workflows that help solopreneurs and small business owners save time, create content and grow online.
+
+## Pages
+- [Home](https://jkdigitalstudio.co/): overview and answers to common questions about AI tools for solopreneurs
+- [Best AI Tools](https://jkdigitalstudio.co/ai-tools.html): recommended AI tools for writing, design, video, planning and automation
+- [About](https://jkdigitalstudio.co/about.html): who JK Digital Studio is
+- [Privacy policy](https://jkdigitalstudio.co/privacy.html)
